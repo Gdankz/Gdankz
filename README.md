@@ -5,7 +5,7 @@
 
 <p align="center"><sub>One dot per day, clockwise from the top. Bigger dots are busier days, and the line joins the busiest day of each month.</sub></p>
 
-I build backends in Go and Laravel, and I like software that touches hardware: Arduino, Raspberry Pi, and machines that move. I am based in Klaten, Central Java, and open to new work and collaborations.
+I build backends in Go and Laravel, and I like software that touches hardware: Arduino, Raspberry Pi, and machines that move. I am based in Klaten, Central Java, and open to collaborations.
 
 <p>
   <a href="https://gdankz.github.io/Portfolio/"><kbd> <br>&nbsp; Portfolio &nbsp;<br>&nbsp;</kbd></a>
