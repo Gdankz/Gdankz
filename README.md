@@ -1,115 +1,77 @@
-<div align="center">
-
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · gdankz</sub></p>
-<h1>Gabriel Bayu Handriyandanar</h1>
-<h2>Product-minded developer</h2>
-<p>Silly People UwU</p>
-<p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Based in Klaten, Central Java, Indonesia · Building at Sanata Dharma University</sub></p>
-<p><a href="https://github.com/gdankz">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/153174551?u=3d86f5da42058013e103bd98bbc37fa38edd0f62&amp;v=4" width="180" alt="Gabriel Bayu Handriyandanar GitHub avatar" />
-</td>
-</tr>
-</table>
-</div>
-
-<h2>What teams can evaluate quickly</h2>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Product-minded developer · Jupyter Notebook · Blade · PHP</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>25 repositories · 2 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>1,801 contributions · 144 active days</p></td>
-</tr>
-</table>
-
-<p><sub>Silly People UwU</sub></p>
-
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>25</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>2</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>1,801</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>27</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
-
-<p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=gdankz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F153174551%3Fu%3D3d86f5da42058013e103bd98bbc37fa38edd0f62%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=gdankz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F153174551%3Fu%3D3d86f5da42058013e103bd98bbc37fa38edd0f62%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Gabriel Bayu Handriyandanar GitHub proof metrics" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gdankz/Gdankz/main/assets/star-chart-dark.svg">
+  <img src="https://raw.githubusercontent.com/Gdankz/Gdankz/main/assets/star-chart-light.svg" width="100%" alt="Gabriel Bayu, backend and IoT developer, next to a circular star chart of the past year of GitHub contributions">
 </picture>
+
+<p align="center"><sub>One dot per day, clockwise from the top. Bigger dots are busier days, and the line joins the busiest day of each month.</sub></p>
+
+I build backends in Go and Laravel, and I like software that touches hardware: Arduino, Raspberry Pi, and machines that move. I am based in Klaten, Central Java, and open to new work and collaborations.
+
+<p>
+  <a href="https://gdankz.github.io/Portfolio/"><kbd> <br>&nbsp; Portfolio &nbsp;<br>&nbsp;</kbd></a>
+  <a href="https://drive.google.com/file/d/1v1khSAosJNf7UScnJxxHU7R623u9CeBf/view?usp=sharing"><kbd> <br>&nbsp; CV &nbsp;<br>&nbsp;</kbd></a>
+  <a href="https://www.linkedin.com/in/gabriel-bayu/"><kbd> <br>&nbsp; LinkedIn &nbsp;<br>&nbsp;</kbd></a>
+  <a href="mailto:gabrielbayu03@gmail.com"><kbd> <br>&nbsp; Email &nbsp;<br>&nbsp;</kbd></a>
 </p>
 
-<h2>Selected work</h2>
+<!-- activity:start -->
+> [!NOTE]
+> **2,844 contributions** in the past year, on 177 active days. 2,733 of them are in private repositories, so the projects below show only part of my work.
+<!-- activity:end -->
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=gdankz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F153174551%3Fu%3D3d86f5da42058013e103bd98bbc37fa38edd0f62%26v%3D4&repos=gdankz%2FCash-Accounting%2Cgdankz%2FMachine-Learning%2Cgdankz%2FAnt-Colony-Optimization%2Cgdankz%2FAustralian-Weather-ANN&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=gdankz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F153174551%3Fu%3D3d86f5da42058013e103bd98bbc37fa38edd0f62%26v%3D4&repos=gdankz%2FCash-Accounting%2Cgdankz%2FMachine-Learning%2Cgdankz%2FAnt-Colony-Optimization%2Cgdankz%2FAustralian-Weather-ANN&v=recruiter-projects-1&mode=dark" width="100%" alt="Gabriel Bayu Handriyandanar selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/Gdankz/Cash-Accounting">Cash-Accounting</a></h3>
-<p>A selected public project.</p>
-<p><sub>TypeScript · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/Gdankz/Cash-Accounting">Read the repository →</a></p>
-</td>
-</tr>
-</table>
+## Skills, and where I used them
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/Gdankz/Machine-Learning">Machine-Learning</a></h3><p>A selected public project.</p><p><sub>Jupyter Notebook · ⭐ 1</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Gdankz/Ant-Colony-Optimization">Ant-Colony-Optimization</a></h3><p>A selected public project.</p><p><sub>Makefile · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Gdankz/Australian-Weather-ANN">Australian-Weather-ANN</a></h3><p>Deep Learning Using Australian Weather and ANN (Accuracy Score : 0.85)</p><p><sub>Jupyter Notebook · ⭐ 0</sub></p></td>
-</tr>
-</table>
+**Backend**<br>
+![Go](https://img.shields.io/badge/Go-262f56?logo=go&logoColor=a99bff) ![Gin](https://img.shields.io/badge/Gin-262f56?logo=gin&logoColor=a99bff) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-262f56?logo=postgresql&logoColor=a99bff) ![Laravel](https://img.shields.io/badge/Laravel-262f56?logo=laravel&logoColor=a99bff) ![Firebase](https://img.shields.io/badge/Firebase-262f56?logo=firebase&logoColor=a99bff)<br>
+Used in [Cash-Accounting](https://github.com/Gdankz/Cash-Accounting), [SIPAIR](https://github.com/Gdankz/PKMLaravel) and [Ami-Catering](https://github.com/Gdankz/Ami-Catering)
 
-<h2>Technical toolkit</h2>
+**Hardware and IoT**<br>
+![Arduino](https://img.shields.io/badge/Arduino-262f56?logo=arduino&logoColor=a99bff) ![C++](https://img.shields.io/badge/C++-262f56?logo=cplusplus&logoColor=a99bff)<br>
+Used in [CNC-Gui](https://github.com/Gdankz/CNC-Gui), [Motorcycle-Counter](https://github.com/Gdankz/Motorcycle-Counter) and [AutomaticHandSanitizer](https://github.com/Gdankz/AutomaticHandSanitizer)
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=gdankz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F153174551%3Fu%3D3d86f5da42058013e103bd98bbc37fa38edd0f62%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=gdankz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F153174551%3Fu%3D3d86f5da42058013e103bd98bbc37fa38edd0f62%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Gabriel Bayu Handriyandanar technology stack" />
-</picture>
-</p>
+**Machine learning**<br>
+![Python](https://img.shields.io/badge/Python-262f56?logo=python&logoColor=a99bff) ![Keras](https://img.shields.io/badge/Keras-262f56?logo=keras&logoColor=a99bff) ![scikit-learn](https://img.shields.io/badge/scikit--learn-262f56?logo=scikitlearn&logoColor=a99bff)<br>
+Used in [Australian-Weather-ANN](https://github.com/Gdankz/Australian-Weather-ANN) and [JST](https://github.com/Gdankz/JST)
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>72% of public code</sub></td>
-<td width="20%" align="center"><strong>Blade</strong><br /><sub>7% of public code</sub></td>
-<td width="20%" align="center"><strong>PHP</strong><br /><sub>7% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>3% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>3% of public code</sub></td>
-</tr>
-</table>
+**Interfaces**<br>
+![TypeScript](https://img.shields.io/badge/TypeScript-262f56?logo=typescript&logoColor=a99bff) ![React](https://img.shields.io/badge/React-262f56?logo=react&logoColor=a99bff) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-262f56?logo=tailwindcss&logoColor=a99bff) ![GNOME Shell](https://img.shields.io/badge/GNOME_Shell-262f56?logo=gnome&logoColor=a99bff) ![PyQt6](https://img.shields.io/badge/PyQt6-262f56?logo=qt&logoColor=a99bff)<br>
+Used in [Portfolio](https://github.com/Gdankz/Portfolio), [Islet](https://github.com/Gdankz/Islet) and [CNC-Gui](https://github.com/Gdankz/CNC-Gui)
 
-<h2>Consistency signal</h2>
+## Projects
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=gdankz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F153174551%3Fu%3D3d86f5da42058013e103bd98bbc37fa38edd0f62%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=gdankz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F153174551%3Fu%3D3d86f5da42058013e103bd98bbc37fa38edd0f62%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Gabriel Bayu Handriyandanar contribution activity" />
-</picture>
-</p>
+### [Islet](https://github.com/Gdankz/Islet)
 
-<hr />
+<a href="https://github.com/Gdankz/Islet"><img src="https://raw.githubusercontent.com/Gdankz/Gdankz/main/assets/islet.jpg" width="100%" alt="Islet expanded at the top of a GNOME desktop, showing the clock, battery, Wi-Fi, Bluetooth, Caffeine, Sound and Record toggles, and a volume slider"></a>
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/gdankz">GitHub</a></td>
-</tr>
-</table>
+A notch-style island for GNOME Shell 50 on Wayland. It shows the clock and status icons at rest, opens into quick controls on hover, and briefly shows notifications or the song that just started. Written in JavaScript, available in English and Indonesian.
 
-<p align="center"><sub>Gabriel Bayu Handriyandanar · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+### [CNC-Gui](https://github.com/Gdankz/CNC-Gui)
+
+Monitoring and safety software for a 3-axis CNC that mills PCBs. It streams G-code to the machine and plots the tool path as it cuts. If the PCB bracket comes loose, the casing opens, or someone presses STOP, it halts the spindle and the motors.
+
+```mermaid
+flowchart TB
+  file[G-code file] --> gui[PyQt6 operator panel]
+  gui --> report[Excel report]
+  gui <-->|USB serial| grbl[GRBL controller: X, Y, Z axes]
+  gui <-->|USB serial| hub[Arduino: encoders, START, STOP]
+  hub <-->|serial| io[Arduino: limit switches, spindle]
+```
+
+### More public work
+
+- [**Cash-Accounting**](https://github.com/Gdankz/Cash-Accounting) tracks a household budget, with a Go and PostgreSQL API behind a React frontend.
+- [**SIPAIR**](https://github.com/Gdankz/PKMLaravel) shows a patient's water intake and urine output live from Firebase. Built with Laravel for the PKM-KC student program.
+- [**Australian-Weather-ANN**](https://github.com/Gdankz/Australian-Weather-ANN) predicts whether it will rain tomorrow, with 85% accuracy on 51,959 held-out rows.
+
+<details>
+<summary>Smaller builds and coursework</summary>
+
+- [Motorcycle-Counter](https://github.com/Gdankz/Motorcycle-Counter): two ultrasonic sensors count passing motorcycles and light an LED for parking capacity. C++ on Arduino.
+- [AutomaticHandSanitizer](https://github.com/Gdankz/AutomaticHandSanitizer): touchless dispenser with an infrared sensor and a servo. C++ on Arduino.
+- [BranchAndBound-Maze](https://github.com/Gdankz/BranchAndBound-Maze): shortest path through a 10x10 maze with a priority queue. Java.
+- [Ant-Colony-Optimization](https://github.com/Gdankz/Ant-Colony-Optimization): route finding between cities with pheromone trails. C++.
+- [GUI-Topsis](https://github.com/Gdankz/GUI-Topsis): desktop app that ranks products by weighted criteria. Python and Tkinter.
+- [SinauGolang](https://github.com/Gdankz/SinauGolang): Go practice, including a small bank system with tests.
+
+</details>
