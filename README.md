@@ -16,7 +16,7 @@ I build backends in Go and Laravel, and I like software that touches hardware: A
 
 <!-- activity:start -->
 > [!NOTE]
-> **2,846 contributions** in the past year, on 177 active days. 2,733 of them are in private repositories, so the projects below show only part of my work.
+> **2,850 contributions** in the past year, on 177 active days. 2,737 of them are in private repositories, so the projects below show only part of my work.
 <!-- activity:end -->
 
 ## Skills, and where I used them
